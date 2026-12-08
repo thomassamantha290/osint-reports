@@ -4,10 +4,8 @@
 
 ## 目录
 
-- `cases/video51/`：`51video.mo.cn` cloaking 门页
-- `cases/dxweb022/`：dxsp 成人短剧 App
-- `cases/aa2app/`：香蕉视频下载页
-- `cases/wyt44/`：44wyt / 22wyt / 97sese 子域
+- `cases/`：国内灰产案例（21 份）
+- 含：51吃瓜、91吃瓜、91爆料、废柴、游点涩、黄桃短剧、AI爽剧、今日看料、吃瓜供应层、618n 支付矩阵、FreeDoor、看看色、51video、dxsp、香蕉视频、44wyt 等
 
 ## 许可
 
