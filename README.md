@@ -4,7 +4,6 @@
 
 ## 目录
 
-- `root/`：01–10 案例与专题（公开版）
 - `cases/video51/`：`51video.mo.cn` cloaking 门页
 - `cases/dxweb022/`：dxsp 成人短剧 App
 - `cases/aa2app/`：香蕉视频下载页
